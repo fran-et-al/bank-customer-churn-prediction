@@ -5,10 +5,11 @@ Comparing traditional machine learning (Decision Tree, GridSearchCV-tuned Random
 
 ## Overview and Business Problem
 
-For retail banks, acquiring new customers is far more expensive than keeping existing ones. When customers close their accounts unexpectedly ("customer churn"), banks lose deposits and long-term relationships, Reaching out to every customer with retention incentives is costly and inefficient.
+For retail banks, acquiring new customers is far more expensive than keeping existing ones (Li et al., 2023). When customers close their accounts unexpectedly ("customer churn"), banks lose deposits and long-term relationships, Reaching out to every customer with retention incentives is costly and inefficient.
 Using the Bank Customer Churn (Churn_Modelling.csv) dataset (10,000 customer records across 14 demographic, geographic, and account-activity attributes; 79.6% stayed vs. 20.4% churned), this project explores:
 1. Which customer traits commonly appear together when clients leave? (Exploratory Behavioral Analysis)
 2. How effectively can predictive models rank at-risk customers so retention teams can focus outreach where it matters most? (Traditional Machine Learning vs. Deep Learning)
+
 Note: Findings reflect historical patterns in this dataset and do not prove the root causes of why individual customers leave.
 
 ## Approach / Methods
