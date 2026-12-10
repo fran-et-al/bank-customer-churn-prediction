@@ -26,7 +26,7 @@ Note: Findings reflect historical patterns in this dataset and do not prove the 
 
 ## Repository Contents and How to Run
 
-* **Final Project_Bank Customer Churn Prediction & Behavioral Analysis_FD.ipynb** - Jupyter Notebook file with code, visualizations, outputs, and analysis
+* **CISB60_Final Project_Bank Customer Churn Prediction & Behavioral Analysis_FD.ipynb** - Jupyter Notebook file with code, visualizations, outputs, and analysis
 * **Churn_Modelling.csv** - Retail banking customer dataset (10,000 records)
 * **CISB60_Final Project Description** - 1-page executive summary of the project
 To run locally: Install numpy pandas matplotlib seaborn scikit-learn tensorflow mlxtend, place Churn_Modelling.csv in the same directory as the .ipynb file, and run all cells.
